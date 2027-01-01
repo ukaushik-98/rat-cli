@@ -7,6 +7,10 @@ edition = "2024"
 name = "hello"
 path = "bin/hello.rs"
 
+[[bin]]
+name = "counter"
+path = "bin/counter.rs"
+
 [dependencies]
 color-eyre = "0.6.5"
 crossterm = "0.29.0"
