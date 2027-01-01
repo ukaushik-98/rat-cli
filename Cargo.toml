@@ -11,6 +11,10 @@ path = "bin/hello.rs"
 name = "counter"
 path = "bin/counter.rs"
 
+[[bin]]
+name = "editor"
+path = "bin/editor.rs"
+
 [dependencies]
 color-eyre = "0.6.5"
 crossterm = "0.29.0"
