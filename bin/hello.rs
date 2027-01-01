@@ -1,7 +1,7 @@
 use ratatui::{DefaultTerminal, Frame};
 
 fn main() -> color_eyre::eyre::Result<()> {
-    let _ = color_eyre::install()?;
+    color_eyre::install()?;
     ratatui::run(app)?;
     Ok(())
 }
